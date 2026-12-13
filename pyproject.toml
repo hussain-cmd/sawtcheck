@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sawtcheck"
+version = "0.1.0"
+description = "Quality gates for dubbed video: silence holes, speech-window fill, and number audits"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hussein Allawi" }]
+keywords = ["dubbing", "localization", "arabic", "ffmpeg", "quality-assurance", "video"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
+    "Natural Language :: English",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+sawtcheck = "sawtcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
